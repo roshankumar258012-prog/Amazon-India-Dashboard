@@ -1,7 +1,7 @@
+# Amazon India Dashboard 📊
+**Student:** [Roshan]  |  **Tool used:** [Excel]
 
-Amazon India Dashboard 📊
-📌 Project Overview
-
+# 📌 Project Overview
 The Amazon India Dashboard is an interactive data analysis project created using Microsoft Excel. It provides insights into sales, profit, discounts, product performance, and order returns through visual charts and interactive filters.
 
 🛠️ Tools Used
